@@ -1,0 +1,78 @@
+body {
+  background-color: #ecf0f1;
+  font-family: "Roboto", sans-serif;
+}
+
+.navbar {
+  background-color: #2c3e50;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  color: white;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%);
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+.workshop-card {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.workshop-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.workshop-card .card-body {
+  padding: 30px;
+  text-align: center;
+}
+
+.workshop-card .card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.workshop-card .card-text {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #7f8c8d;
+}
+
+.btn-workshop {
+  background-color: #3498db;
+  color: white;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.btn-workshop:hover {
+  background-color: #2980b9;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.workshop-section {
+  padding: 60px 0;
+}
